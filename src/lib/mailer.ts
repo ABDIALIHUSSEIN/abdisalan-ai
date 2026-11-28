@@ -10,6 +10,6 @@ export async function sendQuestionAlert(question: string, turn: number) {
     from: "Abdisalan AI <onboarding@resend.dev>",
     to: "abdisalan@asalmediacorp.com",
     subject: "New visitor question on Abdisalan AI",
-    text: `A visitor just asked:\n\n"${question}"\n\n(Turn ${turn} of the conversation)\n\nView live site: https://abdisalan-ai.vercel.app`,
+    text: `A visitor just asked:\n\n"${question}"\n\n(Turn ${turn} of the conversation)\n\nView live site: https://abdisalan.me`,
   });
 }
